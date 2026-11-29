@@ -1,0 +1,493 @@
+{
+  "report_type": "sales_summary",
+  "generated_at": "2026-11-21T18:49:38.560023",
+  "summary": {
+    "total_revenue": 163092.43,
+    "total_profit": 105610.43,
+    "total_units": 2904,
+    "num_transactions": 200,
+    "avg_sale_price": 56.50795
+  },
+  "by_day": [
+    {
+      "period": "2026-08-25",
+      "total_revenue": 2166.98,
+      "total_profit": 1366.98,
+      "total_units": 53
+    },
+    {
+      "period": "2026-08-26",
+      "total_revenue": 259.5,
+      "total_profit": 159.5,
+      "total_units": 10
+    },
+    {
+      "period": "2026-08-27",
+      "total_revenue": 773.16,
+      "total_profit": 509.16,
+      "total_units": 12
+    },
+    {
+      "period": "2026-08-28",
+      "total_revenue": 1477.0,
+      "total_profit": 992.0,
+      "total_units": 43
+    },
+    {
+      "period": "2026-08-30",
+      "total_revenue": 4056.0099999999998,
+      "total_profit": 2708.0099999999998,
+      "total_units": 47
+    },
+    {
+      "period": "2026-08-31",
+      "total_revenue": 1898.84,
+      "total_profit": 1266.84,
+      "total_units": 34
+    },
+    {
+      "period": "2026-09-01",
+      "total_revenue": 2198.91,
+      "total_profit": 1378.91,
+      "total_units": 23
+    },
+    {
+      "period": "2026-09-03",
+      "total_revenue": 3429.33,
+      "total_profit": 2181.33,
+      "total_units": 45
+    },
+    {
+      "period": "2026-09-04",
+      "total_revenue": 193.68,
+      "total_profit": 145.68,
+      "total_units": 8
+    },
+    {
+      "period": "2026-09-06",
+      "total_revenue": 2986.28,
+      "total_profit": 2071.2799999999997,
+      "total_units": 45
+    },
+    {
+      "period": "2026-09-07",
+      "total_revenue": 813.62,
+      "total_profit": 473.62,
+      "total_units": 17
+    },
+    {
+      "period": "2026-09-08",
+      "total_revenue": 5315.68,
+      "total_profit": 3303.68,
+      "total_units": 65
+    },
+    {
+      "period": "2026-09-09",
+      "total_revenue": 2324.31,
+      "total_profit": 1507.31,
+      "total_units": 40
+    },
+    {
+      "period": "2026-09-10",
+      "total_revenue": 3026.9300000000003,
+      "total_profit": 2050.9300000000003,
+      "total_units": 79
+    },
+    {
+      "period": "2026-09-11",
+      "total_revenue": 345.2,
+      "total_profit": 245.2,
+      "total_units": 20
+    },
+    {
+      "period": "2026-09-12",
+      "total_revenue": 2748.87,
+      "total_profit": 1903.87,
+      "total_units": 71
+    },
+    {
+      "period": "2026-09-13",
+      "total_revenue": 1636.48,
+      "total_profit": 1046.48,
+      "total_units": 51
+    },
+    {
+      "period": "2026-09-14",
+      "total_revenue": 9536.7,
+      "total_profit": 6275.7,
+      "total_units": 123
+    },
+    {
+      "period": "2026-09-15",
+      "total_revenue": 1955.4,
+      "total_profit": 1285.4,
+      "total_units": 62
+    },
+    {
+      "period": "2026-09-16",
+      "total_revenue": 2772.23,
+      "total_profit": 1592.23,
+      "total_units": 34
+    },
+    {
+      "period": "2026-09-19",
+      "total_revenue": 3358.67,
+      "total_profit": 2344.67,
+      "total_units": 46
+    },
+    {
+      "period": "2026-09-20",
+      "total_revenue": 90.36,
+      "total_profit": 60.36,
+      "total_units": 3
+    },
+    {
+      "period": "2026-09-21",
+      "total_revenue": 3927.44,
+      "total_profit": 2524.44,
+      "total_units": 64
+    },
+    {
+      "period": "2026-09-22",
+      "total_revenue": 1112.28,
+      "total_profit": 752.28,
+      "total_units": 32
+    },
+    {
+      "period": "2026-09-23",
+      "total_revenue": 4794.91,
+      "total_profit": 3166.9100000000003,
+      "total_units": 68
+    },
+    {
+      "period": "2026-09-24",
+      "total_revenue": 889.23,
+      "total_profit": 613.23,
+      "total_units": 33
+    },
+    {
+      "period": "2026-09-25",
+      "total_revenue": 3798.45,
+      "total_profit": 2632.45,
+      "total_units": 65
+    },
+    {
+      "period": "2026-09-26",
+      "total_revenue": 1665.8,
+      "total_profit": 1075.8,
+      "total_units": 46
+    },
+    {
+      "period": "2026-09-27",
+      "total_revenue": 4112.44,
+      "total_profit": 2728.44,
+      "total_units": 96
+    },
+    {
+      "period": "2026-09-28",
+      "total_revenue": 237.44,
+      "total_profit": 153.44,
+      "total_units": 7
+    },
+    {
+      "period": "2026-09-29",
+      "total_revenue": 1594.08,
+      "total_profit": 1066.08,
+      "total_units": 24
+    },
+    {
+      "period": "2026-09-30",
+      "total_revenue": 2684.22,
+      "total_profit": 1797.22,
+      "total_units": 77
+    },
+    {
+      "period": "2026-10-01",
+      "total_revenue": 468.68000000000006,
+      "total_profit": 288.68,
+      "total_units": 18
+    },
+    {
+      "period": "2026-10-02",
+      "total_revenue": 3954.6899999999996,
+      "total_profit": 2428.69,
+      "total_units": 56
+    },
+    {
+      "period": "2026-10-03",
+      "total_revenue": 269.16,
+      "total_profit": 173.16,
+      "total_units": 12
+    },
+    {
+      "period": "2026-10-04",
+      "total_revenue": 2323.42,
+      "total_profit": 1333.42,
+      "total_units": 22
+    },
+    {
+      "period": "2026-10-05",
+      "total_revenue": 1997.51,
+      "total_profit": 1291.51,
+      "total_units": 43
+    },
+    {
+      "period": "2026-10-07",
+      "total_revenue": 1176.96,
+      "total_profit": 685.96,
+      "total_units": 24
+    },
+    {
+      "period": "2026-10-08",
+      "total_revenue": 578.68,
+      "total_profit": 340.68,
+      "total_units": 17
+    },
+    {
+      "period": "2026-10-09",
+      "total_revenue": 685.81,
+      "total_profit": 427.81,
+      "total_units": 15
+    },
+    {
+      "period": "2026-10-10",
+      "total_revenue": 2182.6,
+      "total_profit": 1250.6,
+      "total_units": 16
+    },
+    {
+      "period": "2026-10-11",
+      "total_revenue": 2718.21,
+      "total_profit": 1892.21,
+      "total_units": 34
+    },
+    {
+      "period": "2026-10-12",
+      "total_revenue": 1056.27,
+      "total_profit": 722.27,
+      "total_units": 25
+    },
+    {
+      "period": "2026-10-13",
+      "total_revenue": 2111.9,
+      "total_profit": 1236.9,
+      "total_units": 35
+    },
+    {
+      "period": "2026-10-14",
+      "total_revenue": 473.99,
+      "total_profit": 275.99,
+      "total_units": 11
+    },
+    {
+      "period": "2026-10-15",
+      "total_revenue": 2724.2400000000002,
+      "total_profit": 1864.24,
+      "total_units": 44
+    },
+    {
+      "period": "2026-10-17",
+      "total_revenue": 162.6,
+      "total_profit": 106.6,
+      "total_units": 4
+    },
+    {
+      "period": "2026-10-18",
+      "total_revenue": 602.85,
+      "total_profit": 378.85,
+      "total_units": 16
+    },
+    {
+      "period": "2026-10-19",
+      "total_revenue": 1386.48,
+      "total_profit": 948.48,
+      "total_units": 43
+    },
+    {
+      "period": "2026-10-20",
+      "total_revenue": 3984.49,
+      "total_profit": 2533.4900000000002,
+      "total_units": 87
+    },
+    {
+      "period": "2026-10-21",
+      "total_revenue": 505.99,
+      "total_profit": 380.99,
+      "total_units": 25
+    },
+    {
+      "period": "2026-10-22",
+      "total_revenue": 1805.48,
+      "total_profit": 1117.48,
+      "total_units": 28
+    },
+    {
+      "period": "2026-10-23",
+      "total_revenue": 2418.91,
+      "total_profit": 1602.9099999999999,
+      "total_units": 51
+    },
+    {
+      "period": "2026-10-24",
+      "total_revenue": 1303.05,
+      "total_profit": 908.0500000000001,
+      "total_units": 40
+    },
+    {
+      "period": "2026-10-25",
+      "total_revenue": 2634.46,
+      "total_profit": 1740.4599999999998,
+      "total_units": 37
+    },
+    {
+      "period": "2026-10-27",
+      "total_revenue": 618.31,
+      "total_profit": 438.31000000000006,
+      "total_units": 17
+    },
+    {
+      "period": "2026-10-30",
+      "total_revenue": 1171.0,
+      "total_profit": 783.0,
+      "total_units": 32
+    },
+    {
+      "period": "2026-10-31",
+      "total_revenue": 3208.16,
+      "total_profit": 1928.16,
+      "total_units": 16
+    },
+    {
+      "period": "2026-11-01",
+      "total_revenue": 1567.26,
+      "total_profit": 1029.26,
+      "total_units": 46
+    },
+    {
+      "period": "2026-11-02",
+      "total_revenue": 1493.16,
+      "total_profit": 949.16,
+      "total_units": 31
+    },
+    {
+      "period": "2026-11-03",
+      "total_revenue": 3956.2,
+      "total_profit": 2456.2,
+      "total_units": 40
+    },
+    {
+      "period": "2026-11-04",
+      "total_revenue": 2412.8199999999997,
+      "total_profit": 1472.82,
+      "total_units": 22
+    },
+    {
+      "period": "2026-11-05",
+      "total_revenue": 1265.68,
+      "total_profit": 825.6800000000001,
+      "total_units": 32
+    },
+    {
+      "period": "2026-11-06",
+      "total_revenue": 4174.73,
+      "total_profit": 2738.73,
+      "total_units": 54
+    },
+    {
+      "period": "2026-11-07",
+      "total_revenue": 693.28,
+      "total_profit": 483.28,
+      "total_units": 14
+    },
+    {
+      "period": "2026-11-08",
+      "total_revenue": 2150.46,
+      "total_profit": 1330.46,
+      "total_units": 26
+    },
+    {
+      "period": "2026-11-09",
+      "total_revenue": 313.2,
+      "total_profit": 238.2,
+      "total_units": 15
+    },
+    {
+      "period": "2026-11-10",
+      "total_revenue": 270.84000000000003,
+      "total_profit": 200.83999999999997,
+      "total_units": 14
+    },
+    {
+      "period": "2026-11-11",
+      "total_revenue": 1023.15,
+      "total_profit": 693.15,
+      "total_units": 15
+    },
+    {
+      "period": "2026-11-12",
+      "total_revenue": 4269.53,
+      "total_profit": 2395.53,
+      "total_units": 37
+    },
+    {
+      "period": "2026-11-13",
+      "total_revenue": 5446.9,
+      "total_profit": 3348.8999999999996,
+      "total_units": 45
+    },
+    {
+      "period": "2026-11-14",
+      "total_revenue": 2017.43,
+      "total_profit": 1287.43,
+      "total_units": 40
+    },
+    {
+      "period": "2026-11-15",
+      "total_revenue": 1260.52,
+      "total_profit": 880.52,
+      "total_units": 29
+    },
+    {
+      "period": "2026-11-16",
+      "total_revenue": 949.34,
+      "total_profit": 679.34,
+      "total_units": 54
+    },
+    {
+      "period": "2026-11-17",
+      "total_revenue": 1874.3799999999999,
+      "total_profit": 1312.38,
+      "total_units": 43
+    },
+    {
+      "period": "2026-11-18",
+      "total_revenue": 283.05,
+      "total_profit": 208.05,
+      "total_units": 15
+    },
+    {
+      "period": "2026-11-19",
+      "total_revenue": 359.22,
+      "total_profit": 209.22,
+      "total_units": 6
+    },
+    {
+      "period": "2026-11-20",
+      "total_revenue": 91.45,
+      "total_profit": 66.45,
+      "total_units": 5
+    },
+    {
+      "period": "2026-11-21",
+      "total_revenue": 4665.4,
+      "total_profit": 3096.4,
+      "total_units": 95
+    },
+    {
+      "period": "2026-11-22",
+      "total_revenue": 1850.1,
+      "total_profit": 1250.1,
+      "total_units": 15
+    }
+  ]
+}
